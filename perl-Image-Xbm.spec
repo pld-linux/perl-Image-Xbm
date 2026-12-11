@@ -7,12 +7,12 @@
 Summary:	Image::Xbm - load, create, manipulate and save xbm image files
 Summary(pl.UTF-8):	Image::Xbm - wczytywanie, tworzenie, modyfikacja i zapis obrazków w formacie xbm
 Name:		perl-Image-Xbm
-Version:	1.08
-Release:	7
+Version:	1.11
+Release:	1
 License:	LGPL
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/%{pdir}/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	3a6cde06d6de70ee98fb1849ba18b385
+# Source0-md5:	d7396f1539de4efe5d5abcc06b4623c5
 URL:		http://search.cpan.org/dist/Image-Xbm/
 BuildRequires:	perl-devel >= 1:5.8.0
 BuildRequires:	rpm-perlprov >= 4.1-13
